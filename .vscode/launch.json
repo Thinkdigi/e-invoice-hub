@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "https://partners.shopify.com/2249496/apps/271464890369/overview",
+            "request": "launch",
+            "url": "https://partners.shopify.com/2249496/apps/271464890369/overview"
+        }
+    ]
+}
